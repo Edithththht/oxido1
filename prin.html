@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>principal</title>
+    <style>
+      body {
+        margin: 0;
+        overflow: hidden;
+        font-family: Arial, sans-serif;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-color: #C8C8C8
+        ; 
+      }
+
+      #instruction {
+        font-size: 50px;
+        color: #A86A2B;
+        text-align: center;
+        margin-bottom: 30px;
+        padding: 20px;
+        border-radius: 10px;
+        max-width: 80%;
+      }
+
+      #homeButton {
+        font-size: 50px;
+        padding: 15px 30px;
+        background-color: #8E4023;
+        color: black;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+      }
+
+      #homeButton:hover {
+        background-color: #674838;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="instruction">
+        Presiona el botón para iniciar.<br>Para reiniciar presiona espacio.
+      </div>
+    <button id="homeButton" onclick="location.href='index.html'">Inicio</button>
+  </body>
+</html>
